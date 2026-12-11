@@ -29,6 +29,7 @@ A curated list of **Chrome extensions** for QA professionals to boost productivi
 - **[Marker.io](https://marker.io)**: Capture screenshots and report bugs to your preferred project management tools.  
 - **[Scribe](https://scribehow.com/)**: Automatically generate step-by-step guides and share them with your team.  
 - **[SnapPage](https://konabayev.com/snappage/)**: Capture full-page and visible-area screenshots for QA notes, bug reports, and visual reviews.  
+- **[Save to Refto](https://refto.one/app/extensions)**: Free Chrome extension to clip full-page screenshots, images, and web references straight into a local-first Mac visual library for design QA and visual reviews.
 
 
 ---
