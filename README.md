@@ -40,6 +40,7 @@ A curated list of **Chrome extensions** for QA professionals to boost productivi
 - **[Siteimprove Accessibility Checker](https://siteimprove.com)**: Evaluate pages for WCAG compliance.  
 - **[ARC Toolkit](https://www.paciellogroup.com/tools/arc-toolkit/)**: Analyze and debug web accessibility issues.  
 - **[Accessibility Insights for Web](https://accessibilityinsights.io/)**: Free extension for automated and guided accessibility testing.
+- **[Client Audit](https://chromewebstore.google.com/detail/mikhlimleclkdgpnniphciiofbfmphna)**: Check a page for SEO and accessibility problems and export a client-readable PDF report, with nothing uploaded.
 
 ---
 
