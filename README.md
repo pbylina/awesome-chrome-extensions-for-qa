@@ -49,6 +49,7 @@ A curated list of **Chrome extensions** for QA professionals to boost productivi
 - **[Clear Cache](https://chrome.google.com/webstore/detail/clear-cache/)**: Quickly clear browser cache for fresh testing.  
 - **[JSON Viewer](https://chrome.google.com/webstore/detail/json-viewer/)**: Format and visualize JSON data.  
 - **[WhatRuns](https://whatruns.com/)**: Discover technologies used by any website.
+- **[TabLens MCP Bridge](https://chromewebstore.google.com/detail/lkonogpbkgjkbegiddmboffofhihhbgc)**: Opt-in Chrome MV3 extension that shares live DOM, tables, console errors, and screenshots with AI debugging agents after scrubbing secrets locally.
 
 ---
 
