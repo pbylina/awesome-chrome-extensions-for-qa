@@ -63,6 +63,7 @@ A curated list of **Chrome extensions** for QA professionals to boost productivi
 - **[Mozilla Observatory](https://observatory.mozilla.org/)**: Evaluate the security headers of websites.  
 - **[Web Security Testing for Chrome](https://chrome.google.com/webstore/detail/web-security-testing/)**: Test websites for security vulnerabilities.  
 - **[SiteLock Secure](https://www.sitelock.com/)**: Check the security status of any website.  
+- **[VPN Leak Guard](https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn)**: Check WebRTC, DNS and public IP leaks from the browser when testing behind a VPN or proxy. Open source (MIT).  
 
 ---
 
