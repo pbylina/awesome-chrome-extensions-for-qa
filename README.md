@@ -22,6 +22,7 @@ A curated list of **Chrome extensions** for QA professionals to boost productivi
 - **[UI.Vision RPA](https://ui.vision/)**: Open-source tool for automating web application tests and workflows.
 - **[Spoof Me](https://chromewebstore.google.com/detail/spoof-me/onbjkmhileedchimkcmieeiomipdljki)**: Test how a site behaves for users on other browsers, OSes, languages, timezones and screen sizes by switching the whole browser identity.
 - **[Mobile Viewer](https://mobileviewer.app/)**: Free Chrome extension for checking responsive layouts and showing clients how their sites look on mobile, with up to five phone or tablet previews and synchronized scrolling.
+- **[MockupTrace](https://mockuptrace.com)**: Free Chrome extension that overlays a Figma mockup (PNG, JPG, WebP or Figma clipboard paste) on the live page, with opacity, 1px nudge, 0.5x Retina scaling and difference mode for pixel perfect design QA.
 
 ---
 
