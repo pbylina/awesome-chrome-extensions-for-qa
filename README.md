@@ -24,7 +24,6 @@ A curated list of **Chrome extensions** for QA professionals to boost productivi
 - **[Mobile Viewer](https://mobileviewer.app/)**: Free Chrome extension for checking responsive layouts and showing clients how their sites look on mobile, with up to five phone or tablet previews and synchronized scrolling.
 - **[Cotton](https://www.heycotton.app/testing)**: Tests websites in Chrome like a real visitor and finds what sets each bug off.
 
-
 ---
 
 ## Bug Reporting Extensions  
